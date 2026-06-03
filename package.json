@@ -1,0 +1,20 @@
+{
+  "name": "ux-silklayer",
+  "version": "1.0.0",
+  "description": "Silk-smooth UX middleware for AI agents — latency masking, error softening, response shaping",
+  "type": "module",
+  "main": "index-standalone.js",
+  "exports": {
+    ".": "./index-standalone.js",
+    "./silk-layer": "./silk-layer.js"
+  },
+  "keywords": [
+    "ux",
+    "middleware",
+    "ai",
+    "latency",
+    "mcp",
+    "agent"
+  ],
+  "license": "MIT"
+}
