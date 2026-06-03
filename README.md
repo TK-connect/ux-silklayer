@@ -46,7 +46,7 @@ const silk = new SilkLayer({
 });
 
 const { text, placeholderShown, error } = await silk.process(
-  () => myAICall(prompt)
+  () => myAICall(prompt),
 );
 
 console.log(text); // always a human-friendly string
@@ -84,7 +84,7 @@ class MySilk extends SilkLayer {
 }
 ```
 
-Static convenience:
+Static convenience (uses the built-in friendly-tone map by default):
 
 ```js
 SilkLayer.shape('処理が完了しました。');
@@ -104,7 +104,7 @@ SilkLayer.shape('処理が完了しました。');
 
 ### `silk.process(fn)` → `Promise<Result>`
 
-`fn` is `async () => string`. Returns `{ text, placeholderShown, error }`.
+`fn` is `() => Promise<string>`. Returns `{ text, placeholderShown, error }`.
 
 ### `silk.shape(text)` / `SilkLayer.shape(text, options?)`
 
