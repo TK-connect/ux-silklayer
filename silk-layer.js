@@ -11,15 +11,15 @@
  */
 
 const PLACEHOLDERS = [
-  '少し整理してるよ',
+  'On it…',
   '考えをまとめてるところ',
   '続けるね',
 ];
 
 const ERROR_MSGS = {
-  timeout:   '少し時間かかってる、続けるよ',
+  timeout:   'Bear with me…',
   reconnect: '話を続けるね',
-  default:   'もう一度考えるね',
+  default:   'Let me try that again…',
 };
 
 const TONE_RULES = [

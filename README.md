@@ -59,16 +59,16 @@ console.log(text); // always a human-friendly string
 | Elapsed | What the user sees |
 |---------|--------------------|
 | < 300 ms | nothing (direct response) |
-| ≥ 300 ms | `"少し整理してるよ"` (or your locale) |
-| ≥ 1500 ms | `"少し時間かかってる、続けるよ"` |
+| ≥ 300 ms | `"On it…"` |
+| ≥ 1500 ms | `"Bear with me…"` |
 | model responds | shaped final response |
 
 ### Error Softening
 
 | Condition | Output |
 |-----------|--------|
-| any throw | `"もう一度考えるね"` |
-| ETIMEDOUT | `"少し時間かかってる、続けるよ"` |
+| any throw | `"Let me try that again…"` |
+| ETIMEDOUT | `"Bear with me…"` |
 
 Error details are never exposed to the user.
 
